@@ -1,43 +1,39 @@
-# Hello, my name is Ruhaan 👋
+# Hey, I'm Ruhaan 👋
 
-### Researcher | Developer | Student Engineer
+I'm a student who enjoys building things, exploring scientific questions, and learning how technology can solve real problems.
 
-In my interests lie building technology, researching scientific ideas, and building systems that have the potential to solve actual problems.
-
-The areas I focus on are artificial intelligence, machine learning, computational biology, software development, and engineering.
+My main interests are artificial intelligence, machine learning, computational biology, software development, and engineering.
 
 ---
 
-## 🔬 Research & Exploration
+## 🔬 Research
 
-- **Cancer Immunotherapy Prediction** — Exploring machine learning algorithms that leverage tumor gene-expression data to predict immunotherapy success.
-- **AI & Financial Literacy** — Working on methods that use AI to help make financial literacy more accessible.
-- **Independent Research** — Investigating the intersection between technology, science, education, and innovation.
+- **Cancer immunotherapy prediction** — Using tumor gene-expression data and machine learning to study whether molecular patterns can help predict responses to immunotherapy.
+- **LENS** — An exploratory machine-learning project looking at how training-data order and input representation may affect neural-network learning. The work is still being tested, and I am not claiming a new method or a general result yet.
+- **Independent research** — Exploring questions where technology, science, and education overlap.
 
-## 💻 Software & AI Projects
+## 💻 Software and AI projects
 
-- **FINNVEST** — A financial literacy system powered by AI built for younger students.
-- **Language Model Development** — Creating language models through PyTorch and publicly available datasets.
-- **Debate Block Searcher** — Creating an application that allows for quick organization and debate preparation.
-- **OpenCaselist MCP** — Playing around with MCP integrations and debate research powered by AI.
+- **FINNVEST** — A financial-literacy learning app for younger students, using pretend money and an AI learning assistant.
+- **Language-model development** — Training and fine-tuning language models with PyTorch and publicly available datasets.
+- **Debate Block Searcher** — A tool for organizing debate research and preparing cases.
+- **OpenCaselist MCP** — Connecting OpenCaselist debate research with AI assistants through the Model Context Protocol.
 
-## ⚙️ Engineering & Robotics
+## ⚙️ Engineering and robotics
 
-- **VEX V5 Robotics** — Building, designing, and testing a robotics system.
-- Interest in mechanical design, automation, programming, and engineering.
+- **VEX V5 Robotics** — Designing, building, programming, and testing robots.
+- I'm also interested in mechanical design, automation, and how software and hardware fit together.
 
-## 🛠️ Tech Stack
+## 🛠️ Tools and technologies
 
 - **Languages:** Python · R · SQL · HTML · JavaScript
-- **Fields:** Machine Learning · AI · Computational Biology · Data Science · Statistics · Software Engineering
-- **Tech:** PyTorch · Git · GitHub · Figma
+- **Areas:** Machine learning · AI · Computational biology · Data science · Statistics · Software engineering
+- **Tools:** PyTorch · Git · GitHub · Figma
 
-## 🌱 Beyond Tech
+## 🌱 Outside of tech
 
-Away from the lab or office, I am involved in speech and debate, athletics, music, and STEM education programs.
-
-I also love working on technology and entrepreneurship projects that help build communities.
+I also spend time on speech and debate, athletics, music, and STEM education programs. I enjoy working on technology and entrepreneurship projects that can be useful to other people.
 
 ---
 
-### Technology. Research. Impact.
+### Building, learning, and testing ideas.
