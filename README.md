@@ -4,8 +4,6 @@ I'm a student who enjoys building things, exploring scientific questions, and le
 
 My main interests are artificial intelligence, machine learning, computational biology, software development, and engineering.
 
----
-
 ## 🔬 Research
 
 - **Cancer immunotherapy prediction** — Using tumor gene-expression data and machine learning to study whether molecular patterns can help predict responses to immunotherapy.
