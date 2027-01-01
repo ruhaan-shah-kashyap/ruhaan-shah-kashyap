@@ -35,6 +35,8 @@ I also spend time on speech and debate, athletics, music, and STEM education pro
 ## AI
 
 AI can be useful for learning and solving problems, but it should not replace understanding how technology works or learning to code. I think the most important thing is still learning computer science and knowing what your code does. AI can make it easier to try ideas, work through problems, and build things you might not have known how to start. But you should not just trust what it gives you. Read the code, test it, and take responsibility for what you make.
+Please visit my Linkdedln: https://www.linkedin.com/in/ruhaansk/
+Please visit some articles on Medium: https://medium.com/@ruhaansk
 
 ---
 
